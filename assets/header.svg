@@ -1,0 +1,72 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Favio Lopez-Parra</title>
+  <desc id="desc">Builder working on financial systems, AI agents, and decision infrastructure.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070A0E" />
+      <stop offset="0.55" stop-color="#0B1017" />
+      <stop offset="1" stop-color="#101822" />
+    </linearGradient>
+    <linearGradient id="accent" x1="732" y1="88" x2="1134" y2="254" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8FF73" />
+      <stop offset="1" stop-color="#65D9FF" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(965 171) rotate(180) scale(300 220)">
+      <stop stop-color="#7CE7D1" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#7CE7D1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#CFE4F2" stroke-opacity="0.055" />
+    </pattern>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#background)" />
+  <rect width="1200" height="340" rx="22" fill="url(#grid)" />
+  <rect width="1200" height="340" rx="22" fill="url(#glow)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.25" stroke="#D8EEF8" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <path d="M52 47H115" stroke="#C8FF73" stroke-width="2" />
+  <circle cx="124" cy="47" r="3" fill="#C8FF73" filter="url(#softGlow)" />
+  <text x="52" y="72" fill="#8FA2AF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">01 / BUILDER PROFILE</text>
+
+  <text x="52" y="139" fill="#F4F8FA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.8">FAVIO</text>
+  <text x="52" y="190" fill="#F4F8FA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.8">LOPEZ-PARRA</text>
+
+  <text x="54" y="229" fill="#B8C5CD" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">FINANCIAL SYSTEMS · AI AGENTS · DECISION INFRASTRUCTURE</text>
+
+  <rect x="52" y="265" width="9" height="9" rx="2" fill="#C8FF73" />
+  <text x="73" y="275" fill="#778B98" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">CHICAGO, IL</text>
+  <path d="M180 269.5H203" stroke="#52616B" />
+  <text x="216" y="275" fill="#778B98" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">BUILDING TITAN FORTRESS</text>
+
+  <g opacity="0.95">
+    <rect x="742" y="73" width="390" height="194" rx="18" stroke="#9CB0BC" stroke-opacity="0.18" />
+    <rect x="778" y="91" width="318" height="158" rx="15" stroke="#9CB0BC" stroke-opacity="0.24" />
+    <rect x="814" y="109" width="246" height="122" rx="12" stroke="#9CB0BC" stroke-opacity="0.32" />
+    <rect x="850" y="127" width="174" height="86" rx="10" stroke="url(#accent)" stroke-opacity="0.7" />
+
+    <path d="M710 170H1161" stroke="#78909E" stroke-opacity="0.24" />
+    <path d="M710 170H925" stroke="url(#accent)" stroke-width="2" />
+    <circle cx="710" cy="170" r="6" fill="#0B1017" stroke="#C8FF73" stroke-width="2" />
+    <circle cx="937" cy="170" r="11" fill="#0B1017" stroke="url(#accent)" stroke-width="2" />
+    <path d="M932 170L936 174L943 165" stroke="#C8FF73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M949 170H1161" stroke="url(#accent)" stroke-width="2" stroke-dasharray="5 7" />
+    <circle cx="1161" cy="170" r="6" fill="#65D9FF" filter="url(#softGlow)" />
+
+    <text x="700" y="151" text-anchor="middle" fill="#7F939F" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" font-weight="650" letter-spacing="1.5">SIGNAL</text>
+    <text x="937" y="102" text-anchor="middle" fill="#AFC0CA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" font-weight="650" letter-spacing="1.5">GATES</text>
+    <text x="1161" y="151" text-anchor="middle" fill="#7F939F" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" font-weight="650" letter-spacing="1.5">RECEIPT</text>
+
+    <text x="937" y="294" text-anchor="middle" fill="#607582" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8">OBSERVE  /  EVALUATE  /  EXPLAIN  /  HAND OFF</text>
+  </g>
+
+  <path d="M1167 28H1175V36M33 304V312H41" stroke="#BFD0D9" stroke-opacity="0.28" stroke-width="1.5" />
+</svg>
